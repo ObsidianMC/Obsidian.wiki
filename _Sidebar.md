@@ -2,10 +2,10 @@
 * [Contribute](https://github.com/ObsidianServer/Obsidian/wiki/Contribute)
 * [Plugin development](https://github.com/ObsidianServer/Obsidian/wiki/Plugin-development)
     * [Basic structure](https://github.com/ObsidianServer/Obsidian/wiki/Basic-structure)
-    * Services
-    * Events
-    * Permissions
-    * Dependencies
-        * Dependency wrapper
-    * Commands
-    * Loading plugins
+    * [Services](https://github.com/ObsidianServer/Obsidian/wiki/Services)
+    * [Events](https://github.com/ObsidianServer/Obsidian/wiki/Events)
+    * [Permissions](https://github.com/ObsidianServer/Obsidian/wiki/Permissions)
+    * [Dependencies](https://github.com/ObsidianServer/Obsidian/wiki/Dependencies)
+        * [Dependency wrapper](https://github.com/ObsidianServer/Obsidian/wiki/Dependency-wrapper)
+    * [Commands](https://github.com/ObsidianServer/Obsidian/wiki/Commands)
+    * [Loading plugins](https://github.com/ObsidianServer/Obsidian/wiki/Loading-plugins)
