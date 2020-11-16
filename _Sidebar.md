@@ -1,7 +1,7 @@
 * [Home](https://github.com/ObsidianServer/Obsidian/wiki)
 * [Contribute](https://github.com/ObsidianServer/Obsidian/wiki/Contribute)
 * [Plugin development](https://github.com/ObsidianServer/Obsidian/wiki/Plugin-development)
-    * Basic structure
+    * [Basic structure](https://github.com/ObsidianServer/Obsidian/wiki/Basic-structure)
     * Services
     * Events
     * Permissions
