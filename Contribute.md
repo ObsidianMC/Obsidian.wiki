@@ -1,5 +1,6 @@
 # How to contribute
 Contributions are always welcome. Consider joining our discord server [![Discord](https://img.shields.io/discord/772894170451804220.svg)](https://discord.gg/gQBtqyXChu), where we discuss our plans and progress.
+A list of wanting features can be found in [Projects](https://github.com/ObsidianServer/Obsidian/projects). See here for a list of [good first issues](https://github.com/ObsidianServer/Obsidian/labels/good%20first%20issue) to get started on.
 
 ## Opening issues
 We are aware of missing vanilla features and don't track them via issues. Feel free to report bugs in already implemented features.
