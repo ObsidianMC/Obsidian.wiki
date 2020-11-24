@@ -3,7 +3,7 @@ Contributions are always welcome. Consider joining our discord server [![Discord
 A list of wanting features can be found in [Projects](https://github.com/ObsidianServer/Obsidian/projects). See here for a list of [good first issues](https://github.com/ObsidianServer/Obsidian/labels/good%20first%20issue) to get started on.
 
 ## Opening issues
-We are aware of missing vanilla features and don't track them via issues. Feel free to report bugs in already implemented features.
+Feel free to report bugs and request features.
 
 ## Creating pull requests
 We accept PRs that fix bugs and implement/extend features. When working on a PR, please follow these recommendations:
