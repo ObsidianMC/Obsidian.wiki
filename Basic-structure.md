@@ -1,5 +1,5 @@
 ## PluginBase
-All plugins must derive from [PluginBase](https://github.com/ObsidianServer/Obsidian/blob/master/Obsidian.API/Plugins/PluginBase.cs) class. This is important for receiving events and making the plugin work as a dependency. It is the only requirement.
+All plugins must derive from [PluginBase](https://github.com/ObsidianServer/Obsidian/blob/master/Obsidian.API/Plugins/PluginBase.cs) class. This is important for receiving events and making the plugin work as a dependency for other plugins. It is the only requirement.
 
 ```cs
 public class MyFirstPlugin : PluginBase
@@ -24,7 +24,7 @@ Plugin class can contain methods with specific signature, which will be called w
 public async Task OnPlayerJoin(PlayerJoinEventArgs playerJoinEvent)
 {
     var player = playerJoinEvent.Player;
-    await player.SendMessageAsync(IChatMessage.Simple($"Welcome {player.Username}!", ChatColor.Gold));
+    await player.SendMessageAsync(IChatMessage.Simple($"Welcome {player.Username}!"));
 }
 ```
 
