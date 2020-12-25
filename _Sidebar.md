@@ -9,3 +9,4 @@
         * [Dependency wrapper](https://github.com/ObsidianServer/Obsidian/wiki/Dependency-wrapper)
     * [Commands](https://github.com/ObsidianServer/Obsidian/wiki/Commands)
     * [Loading plugins](https://github.com/ObsidianServer/Obsidian/wiki/Loading-plugins)
+    * [Chat messages](https://github.com/ObsidianServer/Obsidian/wiki/Chat-messages)
