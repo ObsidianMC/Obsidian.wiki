@@ -17,6 +17,8 @@ public class MyFirstPlugin : PluginBase
 }
 ```
 
+You can obtain this information at runtime through the [Info](https://github.com/ObsidianServer/Obsidian/blob/01d1117ea287ebf870d297312187b426e67bd8eb/Obsidian.API/Plugins/PluginBase.cs#L14) property.
+
 ## Events
 Plugin class can contain methods with specific signature, which will be called when certain events occur on the server. Read more about events [here](https://github.com/ObsidianServer/Obsidian/wiki/Events).
 
